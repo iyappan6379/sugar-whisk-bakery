@@ -103,6 +103,22 @@
   footer a{display:block;padding:3px 0;opacity:.85;font-weight:600}
   footer a:hover{opacity:1;color:var(--mint)}
   .fine{border-top:1px solid rgba(255,255,255,.16);padding-top:19px;text-align:center;font-size:.85rem;opacity:.75}
+  .thumb{overflow:hidden}
+  .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .card:hover .thumb img{transform:scale(1.07)}
+  .thumb .price{z-index:2}
+  .links a{transition:color .25s}
+  .feat .f{transition:transform .3s}
+  .feat .f:hover{transform:translateY(-6px)}
+  .quote{transition:transform .3s}
+  .quote:hover{transform:translateY(-5px)}
+  footer a{transition:opacity .25s,color .25s}
+  @keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  .hero h1{animation:riseIn .85s ease both}
+  .hero p{animation:riseIn .85s ease .15s both}
+  .hero .cta{animation:riseIn .85s ease .3s both}
+  .hero-photo{max-width:840px;margin:48px auto 0;border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow)}
+  .hero-photo img{width:100%;height:300px;object-fit:cover;display:block}
   @media(max-width:720px){.links{display:none}.deco{display:none}}
 </style>
 </head>
@@ -123,6 +139,7 @@
     <h1>Baked <span class="hl">happy</span>,<br>served with a <span class="mint">sprinkle</span> of love.</h1>
     <p>Cloud-soft cakes, crackly croissants and cookies that hug you back — made in small batches by bakers who sing while they whisk.</p>
     <div class="cta"><a class="btn" href="#menu">See today's menu</a><a class="btn mint" href="#packs">Order a cake</a></div>
+    <div class="hero-photo pop"><img src="https://images.pexels.com/photos/29380150/pexels-photo-29380150.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Inside the Sugar Whisk bakery — shelves of fresh bread and pastries" loading="lazy"></div>
   </div>
 </div>
 
@@ -132,13 +149,13 @@
     <h2 class="title">The favourites shelf</h2>
     <p class="sub">Baked at 5 a.m., gone by noon. Pre-order on WhatsApp and we will keep yours aside.</p>
     <div class="grid menu">
-      <article class="card pop"><div class="thumb p1">🎂<span class="price">₹549</span></div>
+      <article class="card pop"><div class="thumb p1">🎂<img src="https://images.pexels.com/photos/10311446/pexels-photo-10311446.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Strawberry cake on a cake stand" loading="lazy"><span class="price">₹549</span></div>
         <div class="body"><h3>Strawberry Cloud Cake</h3><p>Vanilla sponge, fresh strawberries and whipped mascarpone clouds.</p><span class="tag">Bestseller</span></div></article>
-      <article class="card pop d1"><div class="thumb p2">🥐<span class="price">₹119</span></div>
+      <article class="card pop d1"><div class="thumb p2">🥐<img src="https://images.pexels.com/photos/4109467/pexels-photo-4109467.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Freshly baked butter croissants on a plate" loading="lazy"><span class="price">₹119</span></div>
         <div class="body"><h3>Butter Croissant</h3><p>27 flaky layers, French butter, baked twice a day for max crackle.</p><span class="tag">Baked 7am &amp; 4pm</span></div></article>
-      <article class="card pop d2"><div class="thumb p3">🍪<span class="price">₹79</span></div>
+      <article class="card pop d2"><div class="thumb p3">🍪<img src="https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A stack of chocolate-chip cookies" loading="lazy"><span class="price">₹79</span></div>
         <div class="body"><h3>Choco-Chip Hug Cookie</h3><p>Gooey-centred, crisp-edged, loaded with Belgian chocolate chips.</p><span class="tag">Kids love it</span></div></article>
-      <article class="card pop d3"><div class="thumb p4">🧁<span class="price">₹149</span></div>
+      <article class="card pop d3"><div class="thumb p4">🧁<img src="https://images.pexels.com/photos/853005/pexels-photo-853005.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Cupcake with pink frosting" loading="lazy"><span class="price">₹149</span></div>
         <div class="body"><h3>Blueberry Burst Cupcake</h3><p>Blueberry compote heart with a swirl of lemon-butter frosting.</p><span class="tag">New!</span></div></article>
     </div>
   </div>
